@@ -4,7 +4,7 @@
 	<macro name="ship_ter_s_bulwark_macro" class="ship_s">
 		<component ref="ship_ter_s_bulwark" />
 		<properties>
-			<identification name="{4837251,161710}" makerrace="terran" description="{4837251,161711}" icon="ship_s_utility" />
+			<identification name="{4837251,161710}" makerrace="terran" description="{4837251,161711}" icon="icon_s_utility" />
 			<software>
 				<software ware="software_dockmk2" compatible="1" />
 				<software ware="software_flightassistmk1" default="1" />
@@ -15,10 +15,25 @@
 				<software ware="software_targetmk1" compatible="1" />
 				<software ware="software_trademk1" compatible="1" />
 			</software>
+			<jerk>
+				<forward accel="0.6" decel="0.8" ratio="4" />
+				<forward_boost accel="0.5" ratio="3" />
+				<forward_travel accel="0.4" decel="0.9" ratio="4" />
+				<strafe value="0.6" />
+				<angular value="0.7" />
+			</jerk>
 			<storage missile="0" unit="2" />
 			<hull max="2600" />
     		<glow engine="1" />
 			<secrecy level="2" />
+			<steeringcurve>
+				<point position="1.01" value="1" />
+				<point position="1.2" value="0.75" />
+				<point position="1.65" value="0.55" />
+				<point position="2" value="0.32" />
+				<point position="2.4" value="0.2" />
+				<point position="2.7" value="0.17" />
+			</steeringcurve>
 			<purpose primary="trade" />
 			<people capacity="1" />
 			<sounds>
@@ -27,6 +42,7 @@
 			<physics mass="19.475">
 				<inertia pitch="1.696" yaw="1.696" roll="1.357" />
 				<drag forward="2.05" reverse="6.15" horizontal="2.05" vertical="2.05" pitch="3.273" yaw="3.273" roll="3.273" />
+				<accfactors horizontal="0.5" vertical="0.5" />
 			</physics>
 			<thruster tags="small" />
 			<ship type="explorer" />
@@ -42,9 +58,9 @@
 			<connection ref="con_shipstorage_xs_01">
 				<macro ref="shipstorage_gen_xs_01_macro" connection="object" />
 			</connection>
-			<!--     <connection ref="con_storage01">
-        <macro ref="storage_ter_s_miner_solid_01_a_macro" connection="ShipConnection" />
-      </connection> -->
+			<connection ref="con_storage01">
+				<macro ref="storage_ter_s_trans_container_01_a_macro" connection="ShipConnection" />
+			</connection>
 		</connections>
 	</macro>
 </macros>
