@@ -108,9 +108,657 @@
 			<connection name="space" tags="ship ship_s">
 				<offset/>
 			</connection>
+<!-- MESH -->
+      <connection name="ConnectionForanim_cockpit" tags="anim_cockpit animation envmap_cockpit forceoutline part platformcollision ">
+        <offset>
+          <position x="-0.05336961" y="0.5224607" z="-3.716584" />
+        </offset>
+        <parts>
+          <part name="anim_cockpit">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p1.ml_carbonfiber" />
+                  <material id="2" ref="p2multimat.p2_multimat_01" />
+                  <material id="3" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="4" ref="p1terran.ter_p1_fx_01" />
+                  <material id="5" ref="p2interior.int_p2_lights_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.06635" y="2.745386" z="3.441031" />
+              <center x="0" y="0" z="2.384186e-07" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_door" tags="anim_cockpit animation detail_xl forceoutline iklink part walk_ignoreanimation " parent="anim_cockpit">
+        <offset>
+          <position x="-1.146691" y="-1.426111" z="-1.982848" />
+        </offset>
+        <animations>
+          <animation name="cockpit_closed" start="0" end="1" />
+          <animation name="cockpit_opening" start="1" end="61" />
+          <animation name="cockpit_open" start="61" end="62" />
+          <animation name="cockpit_closing" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_door">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2multimat.p2_multimat_01" />
+                  <material id="4" ref="p1.ml_carbonfiber" />
+                  <material id="5" ref="p2interior.int_p2_lights_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.1245896" y="1.008396" z="1.096531" />
+              <center x="0.03670335" y="-0.09793198" z="-0.4863219" />
+            </size>
+            <size_raw>
+              <max x="0.0884279" y="1.008396" z="0.547128" />
+              <center x="0.000541687" y="-0.09793198" z="0.06308103" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_ramp" tags="anim_cockpit animation detail_xl forceoutline iklink part platformcollision walk_ignoreanimation " parent="anim_cockpit">
+        <offset>
+          <position x="0.9988549" y="-2.6732" z="-1.914554" />
+          <quaternion qx="-1.629207e-07" qy="1.629207e-07" qz="1.629207e-07" qw="-1" />
+        </offset>
+        <animations>
+          <animation name="cockpit_closed" start="0" end="1" />
+          <animation name="cockpit_opening" start="1" end="61" />
+          <animation name="cockpit_open" start="61" end="62" />
+          <animation name="cockpit_closing" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_ramp">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="2" ref="p1terran.ter_p1_fx_01" />
+                  <material id="3" ref="p2multimat.p2_multimat_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="2.062798" y="0.1125787" z="0.4955168" />
+              <center x="-2.060781" y="0.06511736" z="0" />
+            </size>
+            <size_raw>
+              <max x="0.990183" y="0.03786085" z="0.495517" />
+              <center x="-0.9881651" y="0.0135238" z="0" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_cockpit_detail_xs" tags="detail_s envmap_cockpit forceoutline nocollision part ">
+        <offset>
+          <position x="-2.980232e-08" y="0.02482128" z="2.191895" />
+        </offset>
+        <parts>
+          <part name="anim_cockpit_detail_xs">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p1interiors.p1_glass_interior_01" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p1.ml_carbonfiber" />
+                  <material id="4" ref="p1effects.p1_chair_ui" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.032831" y="2.525151" z="2.838531" />
+              <center x="-0.06680623" y="0.3682471" z="-6.216505" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_flame_01" tags="animation detail_l engineeffect fx nocollision part speedscale_forward textureanimation useobjectrotation ">
+        <offset>
+          <position x="-0.3654941" y="-0.7647955" z="-11.2073" />
+        </offset>
+        <restrictions>
+          <restriction type="rotation_x">
+            <limits>
+              <min value="-15.000000417413029" />
+              <max value="15.000000417413029" />
+            </limits>
+          </restriction>
+        </restrictions>
+        <animations>
+          <animation name="loop" start="1" end="10" />
+        </animations>
+        <parts>
+          <part name="anim_flame_01">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2fx.fx_p2_thruster_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.924648" y="1.388833" z="6.90754" />
+              <center x="0.3850102" y="0.01780635" z="-6.159071" />
+            </size>
+            <size_raw>
+              <max x="0.924648" y="1.388833" z="6.907539" />
+              <center x="0.3850102" y="0.01780641" z="-6.15907" />
+            </size_raw>
+            <uv_animations>
+              <uv_animation mapchannel="1">
+                <uv_property name="u_offset" controller="linear_float">
+                  <key frame="1" value="0.3" />
+                  <key frame="10" value="3" />
+                </uv_property>
+              </uv_animation>
+            </uv_animations>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_hatch" tags="anim_dockdoor animation detail_xl forceoutline nocollision part ">
+        <offset>
+          <position x="0" y="1.791126" z="2.730242" />
+        </offset>
+        <animations>
+          <animation name="dockingbay_closed" start="0" end="1" />
+          <animation name="dockingbay_opening" start="1" end="61" />
+          <animation name="dockingbay_open" start="61" end="62" />
+          <animation name="dockingbay_closing" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_hatch">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.500007" y="1.664002" z="1.756618" />
+              <center x="0" y="-1.326631" z="-1.501243" />
+            </size>
+            <size_raw>
+              <max x="1.500007" y="0.1686852" z="1.756618" />
+              <center x="2.980232e-08" y="0.1686852" z="-1.381088" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_main" tags="animation part ">
+        <offset>
+          <position x="0" y="0.2308422" z="1.330969" />
+        </offset>
+        <parts>
+          <part name="anim_main" wreck="anim_main_wreck">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_fx_01" />
+                  <material id="4" ref="p2generic.gen_p2_hulltexture_02" />
+                  <material id="5" ref="p2terran.ter_p2_fx_01" />
+                </materials>
+              </lod>
+              <lod index="1">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_fx_01" />
+                  <material id="4" ref="p2generic.gen_p2_hulltexture_02" />
+                  <material id="5" ref="p2terran.ter_p2_fx_01" />
+                </materials>
+              </lod>
+              <lod index="2">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_fx_01" />
+                  <material id="4" ref="p2generic.gen_p2_hulltexture_02" />
+                  <material id="5" ref="p2terran.ter_p2_fx_01" />
+                </materials>
+              </lod>
+              <lod index="3">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_hullpattern_01_b" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_fx_01" />
+                  <material id="4" ref="p2generic.gen_p2_hulltexture_02" />
+                  <material id="5" ref="p2terran.ter_p2_fx_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="3.545434" y="3.000058" z="11.39894" />
+              <center x="1.66893e-06" y="0.04975975" z="-5.486627" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_b_l" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_main">
+        <offset>
+          <position x="-0.01276088" y="-1.876147" z="-8.299649" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_b_l">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.230329" y="0.3132996" z="0.1372058" />
+              <center x="-1.230329" y="-0.04846179" z="0" />
+            </size>
+            <size_raw>
+              <max x="0.8227655" y="0.2789279" z="0.1372057" />
+              <center x="-0.8227655" y="-0.01409015" z="-3.278255e-07" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_rear_l" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_landinggear_b_l">
+        <offset>
+          <position x="-1.465308" y="-0.5054663" z="7.820129e-05" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_rear_l">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.860236" y="0.9872192" z="0.1516366" />
+              <center x="-0.2786838" y="0.255483" z="0" />
+            </size>
+            <size_raw>
+              <max x="0.4526722" y="0.6234693" z="0.1516367" />
+              <center x="0.1288801" y="0.619233" z="-7.450581e-08" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_b_r" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_main">
+        <offset>
+          <position x="-0.01179373" y="-1.944914" z="-8.299648" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_b_r">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.242569" y="0.2789279" z="0.1372058" />
+              <center x="1.242569" y="-0.01409018" z="-9.536743e-07" />
+            </size>
+            <size_raw>
+              <max x="0.8227654" y="0.2789279" z="0.1372057" />
+              <center x="0.8227653" y="-0.01409015" z="-8.121133e-07" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_rear_r" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_landinggear_b_r">
+        <offset>
+          <position x="1.465308" y="-0.4215221" z="7.534027e-05" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_rear_r">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.8724758" y="0.9948131" z="0.1516366" />
+              <center x="0.2909237" y="0.2478892" z="0" />
+            </size>
+            <size_raw>
+              <max x="0.452672" y="0.6234693" z="0.1516365" />
+              <center x="-0.12888" y="0.619233" z="-8.195639e-08" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_f_l" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_main">
+        <offset>
+          <position x="-1.690554" y="-2.784581" z="4.374509" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_f_l">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="2" ref="p2terran.ter_p2_hullpattern_01_b" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.2915264" y="0.3240218" z="0.7451553" />
+              <center x="-0.1292201" y="-0.05676937" z="0.02854633" />
+            </size>
+            <size_raw>
+              <max x="0.2915263" y="0.2143622" z="0.7451552" />
+              <center x="-0.12922" y="0.05289014" z="0.02854645" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_landinggear_f_r" tags="animation detail_xl forceoutline iklink part platformcollision " parent="anim_main">
+        <offset>
+          <position x="1.690554" y="-2.784581" z="4.374509" />
+        </offset>
+        <animations>
+          <animation name="landinggears_inactive" start="0" end="1" />
+          <animation name="landinggears_activating" start="1" end="61" />
+          <animation name="landinggears_active" start="61" end="62" />
+          <animation name="landinggears_deactivating" start="62" end="122" />
+        </animations>
+        <parts>
+          <part name="anim_landinggear_f_r">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="2" ref="p2terran.ter_p2_hullpattern_01_b" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.2915255" y="0.324221" z="0.7451553" />
+              <center x="0.1292181" y="-0.0569694" z="0.02854633" />
+            </size>
+            <size_raw>
+              <max x="0.2915254" y="0.2143617" z="0.7451552" />
+              <center x="0.1292181" y="0.05288977" z="0.02854645" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForanim_poslights" tags="animation detail_m forceoutline nocollision part textureanimation ">
+        <animations>
+          <animation name="loop" start="0" end="100" />
+        </animations>
+        <parts>
+          <part name="anim_poslights">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2fx.fx_p2_gradientcolour_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="3.523139" y="2.723353" z="8.666237" />
+              <center x="-0.00746727" y="0.4225805" z="-2.768517" />
+            </size>
+            <size_raw>
+              <max x="3.523139" y="2.723353" z="8.666237" />
+              <center x="-0.007467091" y="0.4225806" z="-2.768517" />
+            </size_raw>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForcockpit_glass_inside" tags="detail_s envmap_cockpit nocollision part ">
+        <offset>
+          <position x="0" y="2.914554" z="-3.488123" />
+        </offset>
+        <parts>
+          <part name="cockpit_glass_inside">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_cockpitglassinside_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.9978208" y="0.7172041" z="3.158128" />
+              <center x="-4.470348e-08" y="-0.3379812" z="-0.5038147" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForcockpit_glass_outside" tags="detail_xl forceoutline noshadowcaster part platformcollision ">
+        <offset>
+          <position x="-1.9073e-06" y="2.915591" z="-3.488109" />
+        </offset>
+        <parts>
+          <part name="cockpit_glass_outside">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_cockpitglassoutside_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.002243" y="0.7181742" z="3.162527" />
+              <center x="1.937151e-06" y="-0.3381193" z="-0.50377" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionFordetail_l_ladder" tags="detail_l envmap_cockpit part platformcollision walk_stairway ">
+        <offset>
+          <position x="0.5098929" y="1.15618" z="-4.793457" />
+          <quaternion qx="0" qy="-0.7071066" qz="0" qw="-0.7071069" />
+        </offset>
+        <parts>
+          <part name="detail_l_ladder">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2multimat.p2_multimat_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.5255249" y="1.078872" z="0.2881713" />
+              <center x="-0.2376456" y="-1.033103" z="1.192093e-07" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionFordetail_s_main" tags="detail_s forceoutline nocollision part ">
+        <parts>
+          <part name="detail_s_main">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2generic.gen_p2_hulltexture_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="2.419742" y="3.082795" z="10.60656" />
+              <center x="1.847744e-06" y="0.7352827" z="-5.549497" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForfx_decals" tags="detail_s forceoutline nocollision part ">
+        <parts>
+          <part name="fx_decals">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p1paint.paint_p1_decal_01_ter" />
+                  <material id="2" ref="p2paint.pnt_p2_logo_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="2.360885" y="2.420463" z="6.834454" />
+              <center x="5.90086e-06" y="0.3451191" z="-4.271889" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForfx_licence" tags="detail_xl forceoutline fx nocollision part ">
+        <offset>
+          <position x="-0.01214021" y="-0.1045933" z="9.158327" />
+        </offset>
+        <parts>
+          <part name="fx_licence">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2paint.pnt_p2_tailnumber_01" />
+                  <material id="2" ref="p2paint.pnt_p2_logo_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="2.12935" y="0.8038519" z="5.109499" />
+              <center x="0.01589084" y="2.427422" z="-11.67643" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForpart_engine" tags="engineeffect forceoutline part platformcollision ">
+        <offset>
+          <position x="0" y="-0.7647955" z="-7.346999" />
+        </offset>
+        <parts>
+          <part name="part_engine" wreck="part_engine_wreck">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_enginetrim_01" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_hulltexture_02" />
+                </materials>
+              </lod>
+              <lod index="1">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_enginetrim_01" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_hulltexture_02" />
+                </materials>
+              </lod>
+              <lod index="2">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_enginetrim_01" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_hulltexture_02" />
+                </materials>
+              </lod>
+              <lod index="3">
+                <materials>
+                  <material id="1" ref="p2terran.ter_p2_enginetrim_01" />
+                  <material id="2" ref="p2generic.gen_p2_hulltexture_01" />
+                  <material id="3" ref="p2generic.gen_p2_hulltexture_02" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="1.326945" y="1.658918" z="2.704435" />
+              <center x="0" y="0.03550363" z="-2.662331" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForwindow_border_trim" tags="detail_xl nocollision part ">
+        <offset>
+          <position x="0" y="2.583511" z="-4.006536" />
+        </offset>
+        <parts>
+          <part name="window_border_trim">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2fx.fx_p2_windowtrim_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.9807852" y="0.7068787" z="3.132905" />
+              <center x="-1.490116e-08" y="2.980232e-08" z="-1.192093e-07" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+      <connection name="ConnectionForwindow_mode_trim" tags="detail_xl nocollision part ">
+        <offset>
+          <position x="0" y="2.583684" z="-4.006332" />
+        </offset>
+        <parts>
+          <part name="window_mode_trim">
+            <lods>
+              <lod index="0">
+                <materials>
+                  <material id="1" ref="p2fx.fx_p2_modetrim_01" />
+                </materials>
+              </lod>
+            </lods>
+            <size>
+              <max x="0.9812847" y="0.7072019" z="3.133171" />
+              <center x="-1.490116e-08" y="-6.556511e-07" z="-1.192093e-07" />
+            </size>
+          </part>
+        </parts>
+      </connection>
+
 			<connection name="Connection01" group="pilotcontrol" tags="part envmap_cockpit  ">
 				<offset>
 					<position x="-3.194993E-03" y="1.152653" z="-1.93663"/>
+					<rotation pitch="0" yaw="180" roll="0" />
 				</offset>
 				<parts>
 					<part ref="interiors_gen_chair_01.part_chair_01" name="part_chair_01"/>
@@ -178,67 +826,6 @@
 					<part ref="interiors_chair_02_body.part_trackball" name="part_trackball"/>
 				</parts>
 			</connection>
-			<connection name="Connection09" tags="part nocollision forceoutline detail_xl fx  ">
-				<offset>
-					<position x="-1.214021E-02" y="-0.1045933" z="9.158327"/>
-				</offset>
-				<parts>
-					<part name="fx_licence">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1paint.paint_idcode"/>
-									<material id="2" ref="p1paint.paint_logo"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="2.12935" y="0.8061121" z="5.109327"/>
-							<center x="1.589078E-02" y="2.425162" z="-11.6766"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-<!--			<connection name="Connection10" tags="part animation  ">
-				<offset>
-					<position x="1.738635" y="-2.187833" z="17.41811"/>
-					<quaternion qx="-0.5000003" qy="0.5000003" qz="0.4999996" qw="-0.4999998"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_00"/>
-				</parts>
-			</connection>
-			<connection name="Connection11" tags="part animation  ">
-				<offset>
-					<position x="-1.739" y="-2.187833" z="17.41811"/>
-					<quaternion qx="0.4999998" qy="-0.4999998" qz="0.5000002" qw="-0.5000003"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_001"/>
-				</parts>
-			</connection>
-			<connection name="Connection12" tags="part animation  ">
-				<offset>
-					<position x="1.483412" y="-2.006257" z="17.26983"/>
-					<quaternion qx="-1.067702E-07" qy="0.7071064" qz="-0.7071072" qw="4.521864E-14"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_002"/>
-				</parts>
-			</connection>
-			<connection name="Connection13" tags="part animation  ">
-				<offset>
-					<position x="1.483412" y="-2.430355" z="17.26983"/>
-					<quaternion qx="-8.429362E-08" qy="-0.7071071" qz="-0.7071064" qw="1.910639E-07"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_003"/>
-				</parts>
-			</connection> -->
 			<connection name="Connection14" tags="part animation  ">
 				<offset>
 					<position x="0" y="-2.224843" z="-6.951923"/>
@@ -277,617 +864,6 @@
 				<animations/>
 				<parts>
 					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_009"/>
-				</parts>
-			</connection>
-			<connection name="Connection18" tags="part detail_l walk_stairway envmap_cockpit  ">
-				<offset>
-					<position x="0.5098929" y="1.15618" z="-4.793456"/>
-					<quaternion qx="-0" qy="-0.7071068" qz="-0" qw="-0.7071067"/>
-				</offset>
-				<parts>
-					<part name="detail_l_ladder">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1.multimat"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.5255249" y="1.078872" z="0.2881713"/>
-							<center x="1.192093E-07" y="-1.033103" z="0.2376456"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-<!--			<connection name="Connection19" tags="part animation  ">
-				<offset>
-					<position x="-1.498217" y="-2.006257" z="17.26983"/>
-					<quaternion qx="-1.067702E-07" qy="0.7071064" qz="-0.7071072" qw="4.521864E-14"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_010"/>
-				</parts>
-			</connection>
-			<connection name="Connection20" tags="part animation  ">
-				<offset>
-					<position x="-1.498217" y="-2.430355" z="17.26983"/>
-					<quaternion qx="-8.429362E-08" qy="-0.7071071" qz="-0.7071064" qw="1.910639E-07"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_011"/>
-				</parts>
-			</connection> -->
-			<connection name="Connection22" tags="part animation  ">
-				<offset>
-					<position x="0" y="0.2308422" z="1.330969"/>
-				</offset>
-				<animations>
-					<animation name="landinggears_inactive" start="0" end="0"/>
-					<animation name="landinggears_activating" start="0" end="60"/>
-					<animation name="landinggears_active" start="60" end="60"/>
-					<animation name="landinggears_deactivating" start="60" end="120"/>
-				</animations>
-        <parts>
-          <part name="anim_main" wreck="anim_main_wreck">
-            <lods>
-              <lod index="0">
-                <materials>
-                  <material id="1" ref="p1terran.ter_p1_hullpattern_01_b" />
-                  <material id="2" ref="generic.generic_p1_hulltexture" />
-                  <material id="3" ref="generic.generic_p1_fx" />
-                </materials>
-              </lod>
-              <lod index="1">
-                <materials>
-                  <material id="1" ref="p1terran.ter_p1_hullpattern_01_b" />
-                  <material id="2" ref="generic.generic_p1_hulltexture" />
-                  <material id="3" ref="generic.generic_p1_fx" />
-                </materials>
-              </lod>
-              <lod index="2">
-                <materials>
-                  <material id="1" ref="p1terran.ter_p1_hullpattern_01_b" />
-                  <material id="2" ref="generic.generic_p1_hulltexture" />
-                </materials>
-              </lod>
-              <lod index="3">
-                <materials>
-                  <material id="1" ref="p1terran.ter_p1_hullpattern_01_b" />
-                </materials>
-              </lod>
-            </lods>
-            <size>
-              <max x="3.545434" y="3.000058" z="11.39894" />
-              <center x="1.66893e-06" y="0.04975975" z="-5.486627" />
-            </size>
-						<lights>
-							<arealight name="XU AreaLight01" areax="0.1" areay="0.1" radius="0.1" r="208" g="240" b="255" lighteffect="1" range="200" spotattenuation="0.8888889" specularintensity="1" trigger="1" intensity="100">
-								<lightanimations>
-									<lightanimation name="intensity" controller="linear_float">
-										<key frame="0" value="100"/>
-										<key frame="60" value="0"/>
-										<key frame="120" value="100"/>
-									</lightanimation>
-								</lightanimations>
-								<offset>
-									<position x="-1.131404" y="-0.5310232" z="16.21564"/>
-									<quaternion qx="0.4999999" qy="-0.5000002" qz="0.4999999" qw="-0.4999999"/>
-								</offset>
-							</arealight>
-							<arealight name="XU AreaLight02" areax="0.1" areay="0.1" radius="0.1" r="208" g="240" b="255" lighteffect="1" range="200" spotattenuation="0.8888889" specularintensity="1" trigger="1" intensity="100">
-								<lightanimations>
-									<lightanimation name="intensity" controller="linear_float">
-										<key frame="0" value="100"/>
-										<key frame="60" value="0"/>
-										<key frame="120" value="100"/>
-									</lightanimation>
-								</lightanimations>
-								<offset>
-									<position x="1.175916" y="-0.5310232" z="16.21564"/>
-									<quaternion qx="0.4999999" qy="-0.5000002" qz="0.4999999" qw="-0.4999999"/>
-								</offset>
-							</arealight>
-						</lights>
-					</part>
-				</parts>
-				<waypoints/>
-			</connection>
-			<connection name="Connection23" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_main">
-				<offset>
-					<position x="-1.690554" y="-2.784581" z="4.374509" />
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_f_l">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1terran.ter_p1_hullpattern_01_b"/>
-									<material id="2" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.382114" y="0.2955494" z="2.490427"/>
-							<center x="-4.585612E-02" y="-2.757645E-02" z="-7.138252E-03"/>
-						</size>
-						<size_raw>
-							<max x="0.4207001" y="0.1614902" z="2.495268"/>
-							<center x="-4.222119E-02" y="5.324149E-02" z="-6.635666E-03"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection24" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_main">
-				<offset>
-					<position x="1.690554" y="-2.784581" z="4.374509" />
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_f_r">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1terran.ter_p1_hullpattern_01_b"/>
-									<material id="2" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.383619" y="0.2995169" z="2.490047"/>
-							<center x="4.736102E-02" y="-3.154397E-02" z="-7.945061E-03"/>
-						</size>
-						<size_raw>
-							<max x="0.3362579" y="0.1614902" z="2.495268"/>
-							<center x="4.222119E-02" y="5.324149E-02" z="-6.635666E-03"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection25" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_main">
-				<offset>
-					<position x="-1.276088E-02" y="-1.876147" z="-8.299649"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_b_l">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.200447" y="0.3107647" z="0.1372058"/>
-							<center x="-1.200447" y="-4.592693E-02" z="-4.768372E-07"/>
-						</size>
-						<size_raw>
-							<max x="1.645531" y="0.293018" z="0.1372061"/>
-							<center x="-0.8227654" y="-1.409018E-02" z="-4.768372E-07"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection26" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_landinggear_b_l">
-				<offset>
-					<position x="-1.465308" y="-0.5054662" z="7.820129E-05"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_rear_l">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.8303534" y="0.9605418" z="0.1516367"/>
-							<center x="-0.2488011" y="0.2821604" z="0"/>
-						</size>
-						<size_raw>
-							<max x="0.3237921" y="4.236341E-03" z="0.1516368"/>
-							<center x="0.12888" y="0.619233" z="0"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection27" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_main">
-				<offset>
-					<position x="-1.179373E-02" y="-1.944914" z="-8.299648"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_b_r">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.211815" y="0.2789279" z="0.1372058"/>
-							<center x="1.211815" y="-1.409018E-02" z="-4.768372E-07"/>
-						</size>
-						<size_raw>
-							<max x="1.490039E-07" y="0.293018" z="0.1372066"/>
-							<center x="0.8227653" y="-1.409018E-02" z="-4.768372E-07"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection28" tags="part animation iklink platformcollision forceoutline detail_xl  " parent="anim_landinggear_b_r">
-				<offset>
-					<position x="1.465308" y="-0.4215221" z="7.534027E-05"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_landinggear_rear_r">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.8417213" y="0.9675683" z="0.1516366"/>
-							<center x="0.2601693" y="0.275134" z="0"/>
-						</size>
-						<size_raw>
-							<max x="0.581552" y="4.236341E-03" z="0.1516366"/>
-							<center x="-0.12888" y="0.619233" z="0"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection29" tags="part animation  ">
-				<offset>
-					<position x="-1.498217" y="-2.188045" z="18.02068"/>
-					<quaternion qx="7.549797E-08" qy="-1" qz="4.768372E-07" qw="1.947072E-07"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_012"/>
-				</parts>
-			</connection>
-			<connection name="Connection30" tags="part animation  ">
-				<offset>
-					<position x="1.478263" y="-2.188045" z="18.02068"/>
-					<quaternion qx="7.549797E-08" qy="-1" qz="4.768372E-07" qw="1.947072E-07"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part ref="thruster_ship_s_01.anim_thruster_001" name="anim_thruster_013"/>
-				</parts>
-			</connection>
-			<connection name="Connection31" tags="part animation nocollision forceoutline detail_xl anim_dockdoor ">
-				<offset>
-					<position x="0" y="1.791126" z="2.730242"/>
-				</offset>
-				<animations>
-					<animation name="dockingbay_closed" start="0" end="0"/>
-					<animation name="dockingbay_opening" start="0" end="60"/>
-					<animation name="dockingbay_open" start="60" end="60"/>
-					<animation name="dockingbay_closing" start="60" end="120"/>
-				</animations>
-				<parts>
-					<part name="anim_hatch">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1terran.ter_p1_hullpattern_01_b"/>
-									<material id="2" ref="generic.generic_p1_hulltexture"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.500007" y="2.497788" z="1.562107"/>
-							<center x="0" y="-0.5085443" z="-1.299043"/>
-						</size>
-						<size_raw>
-							<max x="1.500007" y="0.1686851" z="1.486631"/>
-							<center x="0" y="0.1686851" z="-1.381088"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-      <connection name="ConnectionFordetail_s_main" tags="detail_s forceoutline nocollision part ">
-        <parts>
-          <part name="detail_s_main">
-            <lods>
-              <lod index="0">
-                <materials>
-                  <material id="1" ref="generic.generic_p1_hulltexture" />
-                </materials>
-              </lod>
-            </lods>
-            <size>
-              <max x="2.419742" y="3.082795" z="10.60656" />
-              <center x="1.847744e-06" y="0.7352827" z="-5.549497" />
-            </size>
-          </part>
-        </parts>
-      </connection>
-      <connection name="ConnectionForfx_decals" tags="detail_s forceoutline nocollision part ">
-        <parts>
-          <part name="fx_decals">
-            <lods>
-              <lod index="0">
-                <materials>
-                  <material id="1" ref="p1paint.paint_p1_decal_01_ter" />
-                  <material id="2" ref="p1paint.paint_logo" />
-                </materials>
-              </lod>
-            </lods>
-            <size>
-              <max x="2.360885" y="2.420463" z="6.834454" />
-              <center x="5.90086e-06" y="0.3451191" z="-4.271889" />
-            </size>
-          </part>
-        </parts>
-      </connection>	  
-			<connection name="Connection33" tags="part noshadowcaster detail_xl   ">
-				<offset>
-					<position x="-1.907349E-06" y="2.915591" z="-3.488109"/>
-				</offset>
-				<parts>
-					<part name="cockpit_glass_outside">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1.cockpit_glass_outside_01"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.002243" y="0.7181742" z="3.162527"/>
-							<center x="1.966953E-06" y="-0.3381193" z="-0.5037699"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection34" tags="part noshadowcaster detail_xl  envmap_cockpit  ">
-				<offset>
-					<position x="4.81354E-08" y="2.914554" z="-3.488123"/>
-				</offset>
-				<parts>
-					<part name="cockpit_glass_inside">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1.cockpit_glass_inside_01"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.9978207" y="0.7172041" z="3.158128"/>
-							<center x="-4.81354E-08" y="-0.3379812" z="-0.5038147"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection35" tags="part animation platformcollision forceoutline anim_cockpit envmap_cockpit  ">
-				<offset>
-					<position x="-5.336961E-02" y="0.5224607" z="-3.716584"/>
-				</offset>
-				<animations>
-					<animation name="cockpit_closed" start="0" end="0"/>
-					<animation name="cockpit_opening" start="0" end="60" startsound="1"/>
-					<animation name="cockpit_open" start="60" end="60"/>
-					<animation name="cockpit_closing" start="60" end="120" starteffect="1"/>
-				</animations>
-				<parts>
-					<part name="anim_cockpit">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-									<material id="2" ref="p1terran.ter_p1_fx_01"/>
-									<material id="3" ref="generic.generic_p1_int_lights_01"/>
-									<material id="4" ref="p1.multimat"/>
-									<material id="5" ref="p1.ml_carbonfiber"/>
-								</materials>
-							</lod>
-							<lod index="1">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-									<material id="2" ref="p1terran.ter_p1_fx_01"/>
-									<material id="3" ref="generic.generic_p1_int_lights_01"/>
-									<material id="4" ref="p1.multimat"/>
-									<material id="5" ref="p1.ml_carbonfiber"/>
-								</materials>
-							</lod>
-							<lod index="2">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-									<material id="2" ref="p1terran.ter_p1_fx_01"/>
-									<material id="3" ref="generic.generic_p1_int_lights_01"/>
-									<material id="4" ref="p1.multimat"/>
-									<material id="5" ref="p1.ml_carbonfiber"/>
-								</materials>
-							</lod>
-							<lod index="3">
-								<materials>
-									<material id="1" ref="p1.multimat"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.701239" y="2.745386" z="3.441031"/>
-							<center x="0.6348898" y="0" z="0"/>
-						</size>
-						<size_raw>
-							<max x="1.701239" y="2.745386" z="3.441031"/>
-							<center x="0.6348897" y="0" z="0"/>
-						</size_raw>
-					</part>
-				</parts>
-				<waypoints/>
-			</connection>
-			<connection name="Connection36" tags="part animation iklink platformcolllision forceoutline anim_cockpit walk_ignoreanimation detail_xl " parent="anim_cockpit">
-				<offset>
-					<position x="-1.146691" y="-1.426111" z="-1.982848"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_door">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1terran.ter_p1_hullpattern_01_b"/>
-									<material id="2" ref="generic.generic_p1_hulltexture"/>
-									<material id="3" ref="generic.generic_p1_int_lights_01"/>
-									<material id="4" ref="p1.ml_carbonfiber"/>
-									<material id="5" ref="p1.multimat"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.1205949" y="1.008396" z="0.9554379"/>
-							<center x="3.270864E-02" y="-9.793198E-02" z="-0.3452291"/>
-						</size>
-						<size_raw>
-							<max x="8.788621E-02" y="1.106328" z="0.4840469"/>
-							<center x="5.41687E-04" y="-9.793198E-02" z="6.308079E-02"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection37" tags="part animation iklink platformcollision forceoutline walk_ignoreanimation anim_cockpit detail_xl " parent="anim_cockpit">
-				<offset>
-					<position x="0.9988548" y="-2.6732" z="-1.914554"/>
-				</offset>
-				<animations/>
-				<parts>
-					<part name="anim_ramp">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-									<material id="2" ref="p1.multimat"/>
-									<material id="3" ref="p1terran.ter_p1_fx_01"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.910553" y="0.3464805" z="0.4955173"/>
-							<center x="-1.908536" y="-0.209151" z="0"/>
-						</size>
-						<size_raw>
-							<max x="1.978348" y="2.433705E-02" z="0.495517"/>
-							<center x="-0.9881651" y="1.352406E-02" z="0"/>
-						</size_raw>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection38" tags="part detail_s nocollision forceoutline envmap_cockpit  ">
-				<offset>
-					<position x="-2.980232E-08" y="2.482128E-02" z="2.191895"/>
-				</offset>
-				<parts>
-					<part name="anim_cockpit_detail_xs">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="generic.generic_p1_hulltexture"/>
-									<material id="2" ref="p1effects.p1_chair_ui"/>
-									<material id="3" ref="p1interiors.p1_glass_interior_01"/>
-									<material id="4" ref="p1.ml_carbonfiber"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="1.032831" y="2.525151" z="2.838531"/>
-							<center x="-6.680623E-02" y="0.3682472" z="-6.216504"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection39" tags="part noshadowcaster detail_xl   ">
-				<offset>
-					<position x="-2.980232E-08" y="2.583511" z="-4.006536"/>
-				</offset>
-				<parts>
-					<part name="window_border_trim">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="p1effects.p1_window_trim_01"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.9807852" y="0.7068786" z="3.132905"/>
-							<center x="-2.980232E-08" y="0" z="0"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection40" tags="part noshadowcaster detail_xl   ">
-				<offset>
-					<position x="-2.980232E-08" y="2.583685" z="-4.006332"/>
-				</offset>
-				<parts>
-					<part name="window_mode_trim">
-						<lods>
-							<lod index="0">
-								<materials>
-									<material id="1" ref="arcp1.cp1_modes"/>
-								</materials>
-							</lod>
-						</lods>
-						<size>
-							<max x="0.9812846" y="0.7072019" z="3.133171"/>
-							<center x="2.980232E-08" y="-7.152557E-07" z="-4.768372E-07"/>
-						</size>
-					</part>
-				</parts>
-			</connection>
-			<connection name="Connection41" tags="part detail_m nocollision animation textureanimation forceoutline  ">
-				<offset/>
-				<animations>
-					<animation name="loop" start="1" end="100"/>
-				</animations>
-        <parts>
-          <part name="anim_poslights">
-            <lods>
-              <lod index="0">
-                <materials>
-                  <material id="1" ref="p1effects.p1_gradient_colour" />
-                </materials>
-              </lod>
-            </lods>
-            <size>
-              <max x="3.523139" y="2.723353" z="8.666237" />
-              <center x="-0.007467091" y="0.4225806" z="-2.768517" />
-            </size>
-						<uv_animations>
-							<uv_animation mapchannel="1">
-								<uv_property name="u_offset" controller="bezier_float">
-									<key frame="0" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="4" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="5" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="9" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="10" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="14" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="15" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="64" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="65" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="69" value="0" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="70" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="99" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-									<key frame="100" value="-0.4" in_tangent_type="step" out_tangent_type="step"/>
-								</uv_property>
-							</uv_animation>
-						</uv_animations>
-					</part>
 				</parts>
 			</connection>
 			<connection name="Connection42" tags="part envmap_cockpit  ">
@@ -938,7 +914,7 @@
 					<quaternion qx="-0" qy="0.7071068" qz="-0" qw="-0.7071067"/>
 				</offset>
 			</connection>
-			<connection name="con_engine_01" tags="engine small platformcollision  standard ">
+			<connection name="con_engine_01" tags="engine small platformcollision  advanced ">
 				<offset>
 					<position x="0" y="-0.7647955" z="-7.346999"/>
 				</offset>
@@ -1010,7 +986,7 @@
 					<quaternion qx="-0" qy="0.6755901" qz="-0" qw="-0.7372774"/>
 				</offset>
 			</connection>
-      <connection name="shield_s" tags="shield small standard unhittable ">
+      <connection name="shield_s" tags="shield small advanced unhittable ">
         <offset>
           <position x="0" y="-0.4131385" z="2.135921" />
           <quaternion qx="0" qy="0" qz="-1" qw="-1.629207e-07" />
@@ -1020,8 +996,7 @@
         <offset>
           <position x="-8.642673e-07" y="1.133539" z="6.290894" />
         </offset>
-      </connection>	
-	  <connection name="con_ishield_01" tags="ishield shield  ishield_ter_s_bulwark" />	  
+      </connection>	 
 		</connections>
 	</component>
 </components>

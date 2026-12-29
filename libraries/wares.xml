@@ -1081,6 +1081,18 @@
 			<owner faction="trinity" />
 		</ware>
 			<!-- Pirate ships -->
+		<ware id="ship_vig_s_douala" name="{4837251,391710}" description="{4837251,391711}" transport="ship" volume="1" tags="ship">
+			<price min="216483" average="254686" max="292889" />
+			<production time="9" amount="1" method="default" name="{20206,901}">
+				<primary>
+					<ware ware="energycells" amount="47" />
+					<ware ware="hullparts" amount="164" />
+				</primary>
+			</production>
+			<component ref="ship_vig_s_douala_macro" />
+			<restriction licence="generaluseship" />
+			<owner faction="scavenger" />
+		</ware>	
 		<ware id="ship_vig_l_mascarino" name="{4837251,493510}" description="{4837251,493511}" transport="ship" volume="1" tags="ship">
 			<price min="4306024" average="6171220" max="8036416" />
 			<production time="207" amount="1" method="default" name="{20206,101}">
@@ -1253,7 +1265,20 @@
 			<restriction licence="capitalship" />
 			<owner faction="teladi" />
 		</ware>
-			<!-- Terran ships -->
+			<!-- Terran ships -->	
+		<ware id="ship_ter_s_bulwark" name="{4837251,161710}" description="{4837251,161711}" transport="ship" volume="1" tags="ship">
+			<price min="254686" average="299630" max="344575" />
+			<production time="9" amount="1" method="default" name="{20206,901}">
+				<primary>
+					<ware ware="computronicsubstrate" amount="7" />
+					<ware ware="energycells" amount="51" />
+					<ware ware="metallicmicrolattice" amount="23" />
+				</primary>
+			</production>
+			<component ref="ship_ter_s_bulwark_macro" />
+			<restriction licence="generaluseship" />
+			<owner faction="pioneers" />
+		</ware>	
 		<ware id="ship_ter_xl_kagawa" name="{4837251,164710}" description="{4837251,164711}" group="ships_terran" transport="ship" size="ship" volume="1" tags="ship">
 			<price min="21208075" average="24950676" max="28693277" />
 			<production time="492" amount="1" method="default" name="{20206,901}">
